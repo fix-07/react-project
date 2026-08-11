@@ -1,0 +1,81 @@
+/* ==========================================================================
+   App.css — all custom styling for this project.
+   Bootstrap's own stylesheet is imported in index.js and handles the
+   component look (navbar, cards, grid). Everything below is our own layer
+   on top of it.
+   ========================================================================== */
+
+/* ---------- Layout ---------- */
+
+.App {
+  min-height: 100vh;
+  background-color: #f7f8fa;
+}
+
+.app-container {
+  margin-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+/* ---------- Navbar ---------- */
+
+.app-nav {
+  margin-right: auto;
+}
+
+.app-navbar-brand {
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+/* ---------- Heading ---------- */
+
+.app-heading {
+  text-align: center;
+  margin-bottom: 3rem;
+  font-weight: 700;
+  color: #212529;
+}
+
+/* ---------- Cards ---------- */
+
+/* Reproduces Bootstrap's `g-4` gutter without needing the utility class */
+.app-cards-row {
+  --bs-gutter-x: 1.5rem;
+  --bs-gutter-y: 1.5rem;
+}
+
+.app-card {
+  height: 100%;
+  border: none;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.app-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.app-card-title {
+  font-weight: 600;
+}
+
+.app-card-text {
+  color: #6c757d;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 767.98px) {
+  .app-container {
+    margin-top: 2rem;
+  }
+
+  .app-heading {
+    font-size: 1.75rem;
+    margin-bottom: 2rem;
+  }
+}
